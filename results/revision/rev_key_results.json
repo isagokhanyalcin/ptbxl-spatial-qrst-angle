@@ -1,0 +1,94 @@
+{
+ "n_cohort": 18558,
+ "n_ref": 5470,
+ "check_primary": {
+  "spatial_abn": 4838,
+  "missed_90": 1806,
+  "missed_ref": 1284
+ },
+ "missed_ci_overall": {
+  "missed_90": [
+   37.3,
+   36.0,
+   38.7
+  ],
+  "missed_ref": [
+   26.5,
+   25.3,
+   27.8
+  ]
+ },
+ "model_drop": {
+  "spatially_abnormal": 4838,
+  "age_masked_over_89": 156,
+  "qrsd_missing_among_age_ok": 0,
+  "in_model": 4682
+ },
+ "agespec_n_adults": 18440,
+ "agespec_n_excluded_under18": 118,
+ "agespec_reclass": {
+  "abnormal_sex_only": 189,
+  "abnormal_agesex_only": 95,
+  "women_80plus_abn_sex": 778,
+  "women_80plus_abn_agesex": 670
+ },
+ "hr": {
+  "n": 5470,
+  "hr_median": 69.0,
+  "hr_q1": 61.0,
+  "hr_q3": 77.0,
+  "spearman_sp_mean_hr": 0.0675,
+  "spearman_p": 0.0,
+  "ols_per10bpm": [
+   1.9131,
+   1.4588,
+   2.3673,
+   0.0
+  ],
+  "q975_per10bpm": [
+   3.3876,
+   1.5362,
+   5.2389,
+   0.0003
+  ],
+  "spearman_fr_gl_hr": 0.0925,
+  "missed_ref_hr_lt100": [
+   27.7,
+   26.4,
+   29.1
+  ],
+  "n_spabn_hr_lt100": 4172
+ },
+ "ref_medians": {
+  "men_sp_mean": [
+   52.9,
+   37.6,
+   69.8
+  ],
+  "men_sp_peak": [
+   31.9,
+   21.5,
+   45.1
+  ],
+  "men_fr_gl": [
+   19.0,
+   9.0,
+   33.0
+  ],
+  "women_sp_mean": [
+   44.1,
+   29.9,
+   60.1
+  ],
+  "women_sp_peak": [
+   25.3,
+   17.1,
+   36.0
+  ],
+  "women_fr_gl": [
+   19.0,
+   9.0,
+   33.0
+  ]
+ }
+}
